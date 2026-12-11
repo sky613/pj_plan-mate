@@ -1,0 +1,11 @@
+project_id = "plan-mate"
+
+[auth]
+enable_anonymous_sign_ins = true
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[functions.purchase-webhook]
+verify_jwt = false

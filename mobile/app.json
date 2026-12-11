@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "계획 메이트",
+    "slug": "plan-mate",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.planmate.planMate"
+    },
+    "android": {
+      "package": "com.planmate.plan_mate"
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-sqlite"
+    ]
+  }
+}
